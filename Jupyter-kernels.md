@@ -5,7 +5,7 @@ Kernel Zero is [IPython](https://ipython.org), which you can get through [ipyker
 
 Here is a list of available Jupyter kernels. If you are writing your own kernel, feel free to add it to the table!
 
-<div style="display: block; min-width: 100%; overflow: visible">
+<div style="display: block; min-width: 100%; overflow: visible; font-size: 7pt">
 
 | Language(s) Version |Name| Jupyter/IPython Version | 3rd party dependencies | Example Notebooks | Notes |
 |---------------------|----|-------------------------|------------------------|-------------------|-------|
