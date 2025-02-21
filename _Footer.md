@@ -1,1 +1,0 @@
-You are viewing the [GitHub wiki](https://github.com/jupyter/jupyter/wiki) associated with [Jupyter](https://jupyter.org/). This is not a notebook.
