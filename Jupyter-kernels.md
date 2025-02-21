@@ -9,7 +9,7 @@ Here is a list of available Jupyter kernels. If you are writing your own kernel,
 
 | Language(s) Version |Name| Jupyter/IPython Version | 3rd party dependencies | Example Notebooks | Notes |
 |---------------------|----|-------------------------|------------------------|-------------------|-------|
-| |[LFortran](https://lfortran.org/) | | |[Binder demo](https://mybinder.org/v2/gl/lfortran%2Fweb%2Flfortran-binde/master?filepath=Demo.ipynb) | Main repository at [GitLab](https://gitlab.com/lfortran/lfortran) |
+| |[LFortran](https://lfortran.org/) | | | | Main repository at [GitHub](https://github.com/lfortran/lfortran) |
 ||[JupyterQ (KX Official Kernel)](https://github.com/jupyter/jupyter/wiki/Jupyter-kernels)|Jupyter|kdb+ ≥ v3.5 64-bit, Python ≥ 3.6, embedPy|[Notebook Examples](https://github.com/KxSystems/jupyterq/blob/master/examples/q_widgets.ipynb)|
 ||[Calysto LC3](https://github.com/Calysto/calysto_lc3)||||Assembly Language for the [Little Computer 3](https://en.wikipedia.org/wiki/LC-3)|
 ||[elm-kernel](https://github.com/abingham/jupyter-elm-kernel)|Jupyter||[Examples](https://github.com/abingham/jupyter-elm-kernel/tree/master/examples)||
@@ -36,6 +36,7 @@ Here is a list of available Jupyter kernels. If you are writing your own kernel,
 | C#, F#, Powershell|[.Net Interactive](https://github.com/dotnet/interactive/)|Jupyter 4| [.Net Core SDK](https://dotnet.microsoft.com/download) |[Binder Examples](https://github.com/dotnet/interactive/blob/main/docs/NotebooksOnBinder.md) |
 |C++|[cling](https://github.com/root-mirror/cling)|Jupyter 4||[Example](https://github.com/root-mirror/cling/blob/master/tools/Jupyter/kernel/cling.ipynb)||
 |C++|[xeus-cling](https://github.com/QuantStack/xeus-cling)|Jupyter >= 5.1||[Example](https://github.com/QuantStack/xeus-cling/tree/master/notebooks)|Supports Jupyter widgets|
+|C++|[xeus-cpp](https://github.com/compiler-research/xeus-cpp)|||[Example](https://mybinder.org/v2/gh/compiler-research/xeus-cpp/main?urlpath=/lab/tree/notebooks/xeus-cpp.ipynb)|Supports Windows, unlike xeus-cling |
 |C++/python|[ROOT](https://github.com/root-project/root/tree/master/bindings/jupyroot)|Jupyter|ROOT >= 6.05|||
 |bc, C, C++, ngspice, Octave, PlantUML|[GPP](https://github.com/user1095108/jupyter-gpp-kernel)|Jupyter|`gcc`, `clang`|[Example](https://github.com/user1095108/jupyter-gpp-kernel/blob/master/example.ipynb)|MetaKernel||
 |[Cadabra2](https://cadabra.science)|[Cadabra2](https://github.com/kpeeters/cadabra2/blob/master/JUPYTER.rst)|Jupyter 5||[Example notebook](https://github.com/kpeeters/cadabra2/blob/master/examples/schwarzschild.ipynb)||
@@ -117,6 +118,7 @@ Here is a list of available Jupyter kernels. If you are writing your own kernel,
 |OCaml >= 4.01|[IOCaml](https://github.com/andrewray/iocaml)|IPython >= 1.1|opam|||
 |OCaml >= 4.02|[OCaml-Jupyter](https://github.com/akabe/ocaml-jupyter)|Jupyter >= 4.0|opam|[Example](https://github.com/akabe/ocaml-jupyter/blob/master/notebooks/introduction.ipynb)|[Docker image](https://github.com/akabe/docker-ocaml-jupyter-datascience)|
 |Octave|[IOctave](https://github.com/calysto/octave_kernel)|Jupyter||[Example](http://nbviewer.jupyter.org/github/Calysto/octave_kernel/blob/master/octave_kernel.ipynb)|MetaKernel|
+|Octave|[xeus-octave](https://github.com/jupyter-xeus/xeus-octave)|Jupyter||[Example](https://mybinder.org/v2/gh/jupyter-xeus/xeus-octave/stable?urlpath=/lab/tree/notebooks/xeus-octave.ipynb)| |
 |PARI/GP >= 2.9|[pari_jupyter](https://github.com/jdemeyer/pari_jupyter)|Jupyter 4||||
 |PHP >= 5.4|[IPHP](https://github.com/dawehner/ipython-php)|IPython >= 2|composer||DEPRECATED, use Jupyter-PHP|
 |PHP >= 7.0.0|[Jupyter-PHP](https://github.com/Litipk/Jupyter-PHP)|Jupyter 4.0|composer, php-zmq|||
@@ -192,7 +194,7 @@ Many kernels are available for installation on [PyPI](https://pypi.python.org/py
 
 ## Additional Related Projects
 
-*   [Jove](https://github.com/jove-sh) - notebook interface in Java; provides Spark and Scala kernels
+<!-- *   [Jove](https://github.com/jove-sh) - notebook interface in Java; provides Spark and Scala kernels  -->
 *   [Brython Magics](https://github.com/kikocorreoso/brythonmagic) - A magic trick to allow you to use Brython code (client-side) in other notebooks  
 *   [pixiedust_node](https://github.com/ibm-watson-data-lab/pixiedust_node) - PixieDust extension that enable a Jupyter Notebook user to invoke Node.js commands.
 
