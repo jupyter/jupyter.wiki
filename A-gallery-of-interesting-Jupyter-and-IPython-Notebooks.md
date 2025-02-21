@@ -1,1 +1,0 @@
-[This page has moved](https://github.com/jupyter/jupyter/wiki)
