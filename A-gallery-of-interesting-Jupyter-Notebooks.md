@@ -51,7 +51,7 @@ Note that [Matt Davis](https://github.com/jiffyclub) has conveniently written a 
 
 ### Introductory Tutorials
 
-* First things first, how to [run code in the notebook](https://nbviewer.jupyter.org/github/jupyter/notebook/blob/main/docs/source/examples/Notebook/Running%20Code.ipynb). There is also a general [collection of notebooks](https://github.com/justineuro/ipython/blob/justineuro-patch-1/examples/IPython%20Kernel/Index.ipynb) from IPython.  Another useful one from this collection is an explanation of our [rich display system](https://nbviewer.jupyter.org/github/ipython/ipython/blob/main/examples/IPython%20Kernel/Custom%20Display%20Logic.ipynb).
+* First things first, how to [run code in the notebook](https://nbviewer.jupyter.org/github/jupyter/notebook/blob/main/docs/source/examples/Notebook/Running%20Code.ipynb). There is also a general [collection of notebooks](https://nbviewer.org/github/justineuro/ipython/blob/justineuro-patch-1/examples/IPython%20Kernel/Index.ipynb) from IPython.  Another useful one from this collection is an explanation of our [rich display system](https://nbviewer.jupyter.org/github/ipython/ipython/blob/main/examples/IPython%20Kernel/Custom%20Display%20Logic.ipynb).
 
 * A [great matplotlib tutorial](https://nbviewer.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-4-Matplotlib.ipynb), part of the fantastic [Lectures on Scientific Computing with Python](https://nbviewer.org/github/jrjohansson/scientific-python-lectures/tree/master) by [J.R. Johansson](https://github.com/jrjohansson).
 
