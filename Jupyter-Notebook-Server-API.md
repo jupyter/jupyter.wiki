@@ -44,6 +44,7 @@ The schema is [here](https://github.com/jupyter/notebook/blob/master/notebook/se
 | ```POST``` | /api/contents<br>/\<path\>/\<file\><br>/checkpoints | post creates a new checkpoint. |
 | ```POST``` | /api/contents<br>/\<path\>/\<file\><br>/checkpoints/\<checkpoint_id\> | post restores a file from a checkpoint. |
 | ```DELETE``` | /api/contents<br>/\<path\>/\<file\><br>/checkpoints/\<checkpoint_id\> | delete clears a checkpoint for a given file. |
+| POST | /api/contents<br>/\<path\>/\<file\><br>/trust | Trust/sign a notebook at the specified path. This marks the notebook as trusted, allowing execution of JavaScript and other potentially unsafe content. Returns HTTP 201 on success. |
 
 ### Kernel API
 
