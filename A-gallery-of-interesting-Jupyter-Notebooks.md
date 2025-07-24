@@ -505,11 +505,11 @@ prettyplotlib, Stack Overflow, and seaborn](https://nbviewer.org/gist/msund/7ac1
 
 * [Function minimization with iminuit](https://nbviewer.org/github/iminuit/iminuit/blob/master/tutorial/tutorial.ipynb), an introductory companion to their [hard core tutorial](https://nbviewer.org/github/iminuit/iminuit/blob/master/tutorial/hard-core-tutorial.ipynb). By the [iminuit project](http://iminuit.github.io/iminuit).
 
-* [Essay Volume Solutions to the Snub Dodecahedron](https://nbviewer.org/gist/archimedeansolids/1fd9b0b183031440ea8938a00ab5bb95) 
- solves the volume of the Thirteenth Archimedean Solid six different ways.
- Menno Kosters' solution makes extensive use of SageMath jupyter notebook version.
+* [Volume Solutions to the Snub Dodecahedron](https://nbviewer.org/gist/archimedeansolids/1fd9b0b183031440ea8938a00ab5bb95) 
+ solves the volume of the Thirteenth Archimedean Solid six ways.
+ Menno Kosters' solution makes extensive use of SageMath Jupyter Notebook version.
  [Mark Adams'](https://archimedeansolids.github.io/)
- solution reveals a secret origin to the golden ratio.
+ solution reveals an origin to the golden ratio.
 
 * [The Discrete Cosine Transform](https://nbviewer.jupyter.org/urls/cs.marlboro.college/cours/spring2019/algorithms/code/discrete_cosine_transform/dct.ipynb), a brief explanation and illustration of the math behind the DCT and its role in the JPEG image format, by [Jim Mahoney](http://cs.marlboro.college).
 
