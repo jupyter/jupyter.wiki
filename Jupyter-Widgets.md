@@ -40,6 +40,7 @@ Beyond the basic form controls (sliders, checkboxes, text inputs, date/color pic
 | [jupyter-innotater](https://github.com/ideonate/jupyter-innotater) | Python | Annotate data including image bounding boxes inline |
 | [jupyter-jsmol](https://github.com/fekad/jupyter-jsmol) | Python | A [JSmol](http://jmol.sourceforge.net/) viewer widget for 3d chemical structures |
 | [jupyter-scatter](https://github.com/flekschas/jupyter-scatter) | Python | Interactive 2D scatter plot widget scaling to millions of points |
+| [k3d-jupyter](https://github.com/K3D-tools/K3D-jupyter) | Python | WebGL 3D plotting: meshes, isosurfaces, volumes, voxels and point clouds ([anywidget](https://anywidget.dev)-based since 3.0.0) |
 | [kepler.gl](https://github.com/keplergl/kepler.gl) | Python | Geospatial analysis tool for large-scale data sets. |
 | [lineup_widget](https://github.com/lineupjs/lineup_widget) | Python | Create, visualize and explore rankings of items based on a set of heterogeneous attributes using [LineUp.js](https://github.com/lineupjs/lineupjs) |
 | [mito](https://github.com/mito-ds/monorepo) | Python | A spreadsheet that generates Pandas code for every edit |
