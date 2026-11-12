@@ -464,6 +464,8 @@ Joe McCarthy](http://interrelativity.com/joe).
 
 * [Geo-Spatial Data with IPython](https://nbviewer.org/github/mqlaql/geospatial-data/blob/master/Geospatial-Data-with-Python.ipynb). Tutorial by [Kelsey Jordahl](http://kjordahl.net/) from SciPy2013.
 
+* [Land surface temperature from GOES-16](https://nbviewer.org/github/eugo-inc/ganymede/blob/main/demo_notebooks/case_studies/goes16_netcdf.ipynb), [streamflow forecasts from the NOAA National Water Model](https://nbviewer.org/github/eugo-inc/ganymede/blob/main/demo_notebooks/case_studies/national_water_model.ipynb) and [resampling Sentinel-2 imagery](https://nbviewer.org/github/eugo-inc/ganymede/blob/main/demo_notebooks/case_studies/sentinel2_resampling.ipynb): three worked notebooks that read public NOAA and Copernicus data straight from cloud storage, with maps and plots of GOES-16 land surface temperature, forecast streamflow at USGS gauges, and Sentinel-2 imagery resampled between 10, 20 and 60 m grids. Part of [ganymede](https://github.com/eugo-inc/ganymede), by [Eugo](https://eugo.io).
+
 ### Data visualization and plotting
 
 * [Plotting pitfalls](https://anaconda.org/jbednar/plotting_pitfalls/notebook): common problems when plotting large datasets, and how to avoid them. By James A. Bednar.
