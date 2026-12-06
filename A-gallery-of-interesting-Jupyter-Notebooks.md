@@ -605,6 +605,8 @@ Note that in the 'collections' section above there are also pandas-related links
 
 * [How to Aggregate Subscriber's Interest using the 3 methods:](https://nbviewer.jupyter.org/github/abbas-taher/Montreal-Python-69/blob/master/Montreal%20Python%2069.ipynb) (1) Python Dictionary, (2) Apache PySpark - GroupBy Transformation,  and (3) Apache PySpark - ReduceBy Transformation by [Abbas Taher](https://github.com/abbas-taher).
 
+* [Day-7 retention with SQLite](https://nbviewer.org/github/israeldi/israeldi/blob/main/ds-ml-interview-masterpack-free-preview.ipynb) — A self-contained Python/SQLite notebook on first-observed cohorts, duplicate events and empty denominators, with fictional data, saved results and four executable checks. By Israel Diego Guerra; AI-assisted and tested.
+
 ## Notebooks in languages other than Python
 
 These are notebooks that use [one of the IPython kernels for other languages](IPython kernels for other languages):
