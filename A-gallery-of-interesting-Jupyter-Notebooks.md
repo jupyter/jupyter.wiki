@@ -607,6 +607,8 @@ Note that in the 'collections' section above there are also pandas-related links
 
 * [Day-7 retention with SQLite](https://nbviewer.org/github/israeldi/israeldi/blob/main/ds-ml-interview-masterpack-free-preview.ipynb) — A self-contained Python/SQLite notebook on first-observed cohorts, duplicate events and empty denominators, with fictional data, saved results and four executable checks. By Israel Diego Guerra; AI-assisted and tested.
 
+* [Can one CSV record take up two lines?](https://nbviewer.org/github/israeldi/israeldi/blob/a52f3b35cf5bc6d13c0fa632fa38ca04ab41f592/python-count-csv-records/csv-records-and-line-breaks.ipynb) — Uses Python's standard CSV reader to compare physical lines with logical records when quoted notes wrap. Includes LF and CRLF examples, saved output, and five executable checks. By Israel Diego Guerra, with AI assistance.
+
 ## Notebooks in languages other than Python
 
 These are notebooks that use [one of the IPython kernels for other languages](IPython kernels for other languages):
